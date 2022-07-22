@@ -38,53 +38,54 @@ I will explain to you every single topic in greater depth and detail.
 ## Activities: 
 
 You will do all the below as part of practice sessions:
-Initialize new Git repository
 
-Make changes, add them to staging area and commit
+* Initialize new Git repository
 
-Create branches, checkout branches and merge branches
+* Make changes, add them to staging area and commit
 
-Perform fast-forward and 3-way merges of the branches
+* Create branches, checkout branches and merge branches
 
-Resolve merge conflicts
+* Perform fast-forward and 3-way merges of the branches
 
-Move into detached HEAD state and make experimental commits there
+* Resolve merge conflicts
 
-Perform rebasing of the branches
+* Move into detached HEAD state and make experimental commits there
 
-You will also learn and practice different GitHub features
+* Perform rebasing of the branches
 
-Connect local and remote repositories
+* You will also learn and practice different GitHub features
 
-Pushing, fetching and pulling operations
+* Connect local and remote repositories
 
-Open Pull Request
+* Pushing, fetching and pulling operations
 
-Merge Pull Request
+* Open Pull Request
 
-Add software versions using Git Tags
+* Merge Pull Request
 
-Create forks from other repositories
+* Add software versions using Git Tags
 
-Contribute to public repositories using technique of forks and pull requests
+* Create forks from other repositories
+
+* Contribute to public repositories using technique of forks and pull requests
 
 Perform rebasing with squashing
 
-## ### What you’ll learn:
+## ## ### What you’ll learn:
 
-Deeply understand how Git works under the hood
-Use Git not just in terminal but also in graphical user interfaces like GitHub Desktop, SourceTree, Visual Studio Code
-Learn different GIt objects - blobs, trees, commits and annotated tags
-Create local and remote Git repositories
-Perform basic and advanced Git operations
-Learn how to perform rebasing and merging of the branches
-Learn what is pull request and how to create pull request at GitHub
-Contribute to public repositories using technique of forks and pull requests from the forked repository
-Understand what is semantic versioning and how to use Git Tags in order to create software release versions
-Learn advanced Git operations - squashing, cherry-picking, amending, reverting commits.
-Are there any course requirements or prerequisites?
-We will start from the very beginning, from basic Git features and move on to advanced techniques and operations
-Prepare only your Mac, Windows or Linux/Unix computer. Anything will work.
-If you are new to Git, please start from the very beginning: learn how Git works and how to perform basic operations (git add, git commit, git branch)
-If you are advanced Git user I highly recommend you to watch "How Git works under the hood" section and then jump to advanced Git features like squashing, cherry-picking etc.
+* Deeply understand how Git works under the hood
+* Use Git not just in terminal but also in graphical user interfaces like GitHub Desktop, SourceTree, Visual Studio Code
+* Learn different GIt objects - blobs, trees, commits and annotated tags
+* Create local and remote Git repositories
+* Perform basic and advanced Git operations
+* Learn how to perform rebasing and merging of the branches
+* Learn what is pull request and how to create pull request at GitHub
+* Contribute to public repositories using technique of forks and pull requests from the forked repository
+* Understand what is semantic versioning and how to use Git Tags in order to create software release versions
+* Learn advanced Git operations - squashing, cherry-picking, amending, reverting commits.
+* Are there any course requirements or prerequisites?
+* We will start from the very beginning, from basic Git features and move on to advanced techniques and operations
+* Prepare only your Mac, Windows or Linux/Unix computer. Anything will work.
+* If you are new to Git, please start from the very beginning: learn how Git works and how to perform basic operations (git add, git commit, git branch)
+* If you are advanced Git user I highly recommend you to watch "How Git works under the hood" section and then jump to advanced Git features like squashing, cherry-picking etc.
 
